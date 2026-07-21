@@ -3,7 +3,7 @@
 I make robots learn in GPU simulation and prove it on real hardware. I like the last mile: stacks so new they don't work together yet. My format is the live demo: real hardware, running in front of the audience.
 
 - 🚀 Presented Gemma 2 to the world at Google Tokyo, with a surprise appearance by Google's CEO ([video](https://www.youtube.com/watch?v=Kd7VJ-TKb8I)), and the Gemma 3 launch at Google Paris, everything running live on Jetson Orin Nano ([demo code](https://github.com/asierarranz/gemma-jetson-demos))
-- 🤖 Built a live GPU physics demo for an NVIDIA event in Japan: a Unitree G1 humanoid you can command in English, Spanish or Japanese, running on NVIDIA Newton and MuJoCo Warp
+- 🤖 Built a live GPU physics demo for an NVIDIA event in Japan: a Unitree G1 humanoid you can command in English, Spanish or Japanese, running on NVIDIA Newton and MuJoCo Warp ([code](https://github.com/asierarranz/mujoco-warp-humanoid-demo))
 - 🎙️ NemoCast at Computex 2026: two UBTECH Alpha Mini robots hosting a live AI news show, with the LLM, TTS and live translation running on a single 8 GB Jetson Orin Nano Super
 - 🧠 Made "the ChatGPT before ChatGPT": AskSkynet, a web chat with GPT-2, live in 2019 ([story](https://medium.com/@asierarranz/the-chatgpt-before-chatgpt-how-i-created-a-chatgpt-4-years-ago-afefc9bfbcb4))
 - 🏅 IBM patent on 3D visualization of quantum circuits, from my IBM Quantum years ([patent](https://patents.justia.com/patent/11580286))
