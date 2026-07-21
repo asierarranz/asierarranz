@@ -7,7 +7,7 @@ I make robots learn in GPU simulation and prove it on real hardware. I like the 
 - 🎙️ NemoCast at Computex 2026: two UBTECH Alpha Mini robots hosting a live AI news show, with the LLM, TTS and live translation running on a single 8 GB Jetson Orin Nano Super
 - 🧠 Made "the ChatGPT before ChatGPT": AskSkynet, a web chat with GPT-2, live in 2019 ([story](https://medium.com/@asierarranz/the-chatgpt-before-chatgpt-how-i-created-a-chatgpt-4-years-ago-afefc9bfbcb4))
 - 🏅 IBM patent on 3D visualization of quantum circuits, from my IBM Quantum years ([patent](https://patents.justia.com/patent/11580286))
-- 🛠️ Needed to flash my DGX Spark from a Mac, so I built the workflow myself, and NVIDIA adopted it as the official one
+- 🛠️ Needed to flash my DGX Spark from a Mac, so I built the workflow myself, and NVIDIA adopted it as the official one ([docs](https://docs.nvidia.com/dgx/dgx-spark/system-recovery.html))
 - 🎤 GTC Taipei 2026 session: How to Run Open Models and Agentic AI Efficiently at the Edge ([replay](https://www.nvidia.com/en-us/on-demand/session/gtctaipei26-stw61066/))
 - 🏆 TechCrunch Disrupt SF Hackathon winner ([2015](https://www.qualcomm.com/news/onq/2015/11/developer-month-asier-arranz-brings-winning-ways-2015-techcrunch-disrupt)) and Qualcomm Developer of the Month
 
