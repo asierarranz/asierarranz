@@ -1,10 +1,10 @@
 # Asier Arranz
 
-Tokens from my real brain: I'm curious by nature and love to inspire others, that's why I bring papers from research to demos in no time. I am a mix between applied research and community building. Before NVIDIA I was at IBM Research on Quantum computing, where the project I made for the hackathon for fun, ended in a patent and with me working in that amazing lab in forests of Yorktown, New York.
+Tokens from my real brain:
 
-Later, some people at OpenAI published GPT-2 as a repo, and I built a website around it during the first days, so people can ask questions, making a kind of "ChatGPT" before ChatGPT (I think it was the first GPT online worldwide!), I bought a NVIDIA Jetson NX, put it inside, and this indirectly brought me to work at NVIDIA!
+I'm curious by nature and love to inspire others, that's why I bring papers from research to demos in no time. I am a mix between applied research and community building. Before NVIDIA I was at IBM Research on Quantum computing, where the project I made for the hackathon for fun, ended in a patent and with me working in that amazing lab in forests of Yorktown, New York.
 
-So this is still my motto, play with things on the research phase, and make something!
+Later, some people at OpenAI published GPT-2 as a repo, and I built a website around it during the first days, so people can ask questions, making a kind of "ChatGPT" before ChatGPT (I think it was the first GPT online worldwide!), I bought a NVIDIA Jetson NX, put it inside, and this indirectly brought me to work at NVIDIA! So this is still my motto, play with things on the research phase, and make something!
 
 And this is exactly what I do now at NVIDIA, playing with research (GR00T, Cosmos, Newton, Mujoco Warp, Isaac Teleop, etc.) [Will add all the keywords at the end], and creating demos around use cases that can inspire communities of developers, researchers, partners or enterprises.
 
